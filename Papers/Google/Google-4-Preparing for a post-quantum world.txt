@@ -1,0 +1,47 @@
+Why the quantum era needs new cryptography
+A cryptographically relevant quantum computer will arrive, possibly sooner than anticipated. Migrating to new standards takes years and the hardware we build today will still be used when quantum computers arrive. We need action now to secure the quantum future. There are two key risks to address: "store now, decrypt later" and "digital forgery."
+
+Store now, decrypt later
+Store now, decrypt later is a waiting game. An adversary intercepts encrypted data today and holds onto it. Once a quantum computer can break the encryption, collected data is at risk of exposure. This risk is most acute for long-term secrets, like sensitive government data, trade secrets, or health information.
+
+Digital forgery
+A digital signature helps verify that common online activities like software updates, transactions, or official documents are genuine. Once a quantum computer can forge digital signatures, attackers can do things like produce fake documents that appear trustworthy and perform illicit actions that appear authorized. We can mitigate this threat by building hardware and software today that is able to produce quantum-safe signatures for years to come.
+
+How Google is rolling out PQC to protect everyday products
+We’re building post-quantum cryptography into the products people around the world rely on, from the browser to the phone to the Cloud. Protection is arriving before the threat does.
+
+Android
+Android is building quantum-safe protections into every layer of the operating system to protect users from a future quantum computer. Protections kick in the moment a user powers on their device, each time an app is installed or updated, and more.
+
+Google Chrome Chrome already protects the web traffic you send every day, so data intercepted now can't be unlocked later once quantum computers catch up. It takes on the store-now-decrypt-later threat directly.
+
+Google Cloud
+Google Cloud published its roadmap to achieve full PQC readiness by 2029. This plan will help protect against store-now-decrypt-later threats, strengthen digital signatures, and create systems that can easily adopt new security standards.
+
+OpenTitan
+Google helped create a foundational security component that ensures devices boot up safely and remain protected. This technology provides a "quantum-resistant" way to verify device software is authentic and tamper-free.
+
+Emerging technologies
+Google's security experts find and fix potential quantum computing vulnerabilities, sharing their discoveries safely so the industry can strengthen defenses. This gives everyone the necessary time to update their systems.
+
+Our roadmap to 2029
+We’ve set a 2029 target to complete our post-quantum migration. This goal is aligned with the latest progress in quantum computing research.
+
+Five actions leaders can take to prepare for the quantum era
+No single organization can secure the quantum era alone, which is why we’re sharing both our own commitments and a set of recommendations for policy leaders who will shape the transition.
+
+Take migration beyond public networks into the sectors people depend on most like energy, telecommunications, and healthcare. It closes the gaps in the systems people rely on every day and protects the trust infrastructure behind them, alongside the certificate authorities that underpin it.
+
+Secure AI foundation
+Treat post-quantum cryptography as a required foundation for AI, not an afterthought. Cryptography is what secures AI, so protecting it now safeguards the enduring economic potential of AI innovation.
+
+Reduce global fragmentation
+Rally behind the NIST standards as a single global benchmark, instead of partial or unproven alternatives. A shared standard lets everyone move faster together, and closes the interoperability and security gaps that fragmentation creates.
+
+Promote cloud-first upgrades
+Move legacy systems to the cloud rather than spending public budgets patching hard-coded cryptography. Consider enabling cloud migration for legacy public sector systems by removing or addressing regulatory barriers, where appropriate.
+
+Collaborate with the technical experts
+Keep an open, ongoing dialogue with quantum researchers and specialists. A capable quantum computer is no longer a distant, hypothetical threat, so staying close to the experts is how policymakers get ahead of the threat instead of getting caught off guard.
+
+

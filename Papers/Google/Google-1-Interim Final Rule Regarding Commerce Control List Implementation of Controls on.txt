@@ -1,0 +1,137 @@
+Google welcomes the opportunity to provide comments in response to the Interim Final Rule Regarding Commerce Control List Additions and Revisions, and Implementation of Controls on Advanced Technologies Consistent with Controls Implemented by International Partners.
+
+Google’s mission is to organize the world’s information and make it universally accessible and useful. It is no coincidence that Google was founded in the United States, and we cherish the values and freedoms that have allowed us to grow and serve so many users. Accordingly, we
+are fully committed to working with the Bureau of Industry and Security (BIS) and other agencies to respond to the national security implications of particular applications and end-uses of advanced technologies, consistent with the standards and requirements of the
+Export Control Reform Act of 2018 (“ECRA”). We have expressed these views previously, including in previous public comments to BIS regarding export controls on emerging technologies in general.
+
+Our comments focus in particular on the quantum computing elements of the above interim final rule. The Google Quantum AI team is a global quantum computing industry leader. We are building quantum computers using superconducting integrated circuits. Our comprehensive approach includes control electronics, cryogenics, wiring, and chip fabrication to support operational quantum processors. Our scope is to lay the technological, scientific, and engineering foundations for building large-scale quantum computing systems for a wide set of applications, from national security to fundamental science to molecular modeling in fields like materials design or green energy
+
+We offer below information and views on the potential impact of deemed exports on the quantum computing industry, including anticipated challenges associated with compliance with deemed export restrictions, followed by technical comments and comments on practical challenges and uncertainties associated with implementation of the interim final rule.
+
+BIS should retain the general licenses authorizing deemed exports of quantum-related items to support US industry competitiveness in the development of useful quantum computers 
+
+We appreciate BIS’s acknowledgement of the critical role of foreign talent in US quantum computing competitiveness and the implementation of a deemed export exemption for these quantum computing controls. We urge BIS to retain this exemption, as the unique expertise necessary for the development of quantum computing is difficult to find and not broadly available in the market. Many experts in the field come from outside the United States but would prefer to work for US companies pursuing quantum computing projects. Their presence increases US competitiveness and therefore economic security.
+
+In practice, the deemed export licensing experience at Google has often led to negative and counterintuitive outcomes, and we are concerned that significantly expanding the scope of quantum computing work covered by deemed export controls would magnify these impacts. This could occur both directly, from an increase in the volume of licenses needed for our team, but also due to a dramatic increase in deemed export license application volume across the
+industry, which could overburden BIS and make licensing wait times unworkable. It is worth noting here that the quantum industry continues to expand, so this problem would only get worse over time.
+
+Negative impacts we have experienced through the deemed export licensing process include:
+
+Overly restrictive license conditions, which leads to situations in which licenses are
+granted but in practice prevent the applicants from performing their intended work. In
+several cases, employees with world-class expertise subject to such conditions were
+subsequently granted permanent resident status within the US by other federal
+agencies, and thus no longer subject to deemed export licensing requirements. The
+restrictions, in retrospect, appear to have been excessive and suggest both
+technological progress and national security could be protected with a less severe
+approach.
+
+Long wait times, in some cases on the order of years. Development of emerging
+technologies like quantum computing moves very quickly, and hiring world-class experts
+only to have them not be able to work in their area of expertise for years could have a
+major, detrimental impact on US companies’ global competitiveness.
+
+In its request for comments on the deemed export impacts of this rule, BIS asked how deemed exports might impact our hiring practices. We would emphasize again that some of the roles for which we are hiring require very specialized expertise, with only a few experts worldwide. This means that, even if the absolute numbers of foreign nationals impacted by deemed export requirements were minimal, they could have a significant impact on our progress. We therefore would endeavor to continue recruiting the best talent in the world.
+
+BIS should clarify the scope of the general license for deemed exports with regard to 4D906 source code As described above, we strongly support the deemed export control exclusion for quantum
+computing technologies in this interim final rule. We request one clarification with regard to this
+exception: the deemed export and deemed reexport exclusions explicitly apply to “technology
+for quantum items in ECCNs 4D906 or 4E906,” but 4D906 software is not itself explicitly listed.
+We would like BIS to clarify whether the exclusions are intended to cover releases of 4D906
+source code.
+
+License Exception for Implemented Export Controls
+We thank the USG for its efforts to ensure aligned controls are implemented in like-minded
+countries, and to exempt such countries from being subject to US controls. Multilateral
+implementation of export controls is critical for retaining US competitiveness in global markets
+like quantum computing, and as such we appreciate BIS introducing the License Exception
+Implemented Export Controls (IEC).
+
+BIS should take steps to avoid duplicative licensing requirements
+While the IEC is an important step toward simplifying exports to like-minded partners, it will, as
+currently defined, also create duplicative licensing requirements in certain situations.
+Specifically, companies might need to seek both an IEC country export license and a reexport
+license from the United States. For example, if a US company is collaborating with a Japanese
+vendor to develop a 4A906.c component and the component must be fabricated in Taiwan, the
+export of the design file would presumably require an export license from Japan and a reexport
+license from the United States. BIS should adopt a policy that reexport licenses from the US are
+not required if a transaction is authorized by an IEC country.
+
+BIS should make quantum-related software and technology eligible for License Exception TSR
+Google notes that, when looking at software and technology exports, the scope of License
+Exception IEC is much narrower than the license exception commonly available for other
+software and technology, License Exception TSR. This fact is difficult to square with the
+relatively nascent stage of the quantum computing industry—especially as compared to the
+numerous other highly-controlled software and technology items with established dual-use risks
+that are nevertheless eligible for export or reexport under the broader License Exception TSR.
+
+The implications of this are significant. Many US companies maintain non-US subsidiaries with
+research teams that are contributing to the development of quantum computing. Many (if not all)
+of those subsidiaries are located in countries eligible for License Exception TSR, but it is more
+likely that some of the subsidiaries are located outside of an IEC country. This means that US companies that could allow collaborations with a non-IEC subsidiary on the development of
+3A001 semiconductors would require a license to collaborate with that same entity when
+developing a 4A906.b quantum processor.
+
+Even where IEC is available, the structure of the license exception creates difficulty for
+intracompany collaboration. Because different IEC countries have different scopes of
+authorizations, it is not possible to open up all collaboration with all affiliates located in IEC
+countries. Taking the example of Germany under the IEC authorization as published on
+November 1, a US company could not merely establish a rule that its German subsidiary could
+access all technology under ECCN 3E901 because IEC only authorizes exports of 3E901
+technology for the development of 3A901.a.1 items. Further partitioning would be required
+within a repository of 3E901 technology, and complex rules would need to be established to
+allow access to different repositories classified under the same ECCN.
+
+Finally, looking beyond intracompany collaboration, many important nodes of the supply chain
+are located outside of IEC countries but are normally eligible for License Exception TSR. For
+instance, it is widely recognized that Taiwan is central to semiconductor fabrication, and fabs in
+Taiwan are often able to receive designs for fabrication under License Exception TSR. Quantum
+researchers hoping to iterate rapidly on semiconductor designs may require a large number of
+export licenses to deliver multiple versions of design files to Taiwan, because these designs are
+for use in a quantum computer.
+
+Even if BIS believes that the specific risks of quantum computing hardware requires the stricter
+licensing structure of License Exception IEC, Google does not believe that the software and
+technical data for the development or production of these items warrants the much stricter
+treatment under License Exception IEC than other highly sensitive technology that is eligible for
+under TSR. To enable more nimble cross-border collaboration, Google suggests that BIS make
+relevant software and technology ECCNs eligible for License Exception TSR.
+
+BIS should make practical improvements to IEC
+Google appreciates the decision to establish a process for updating the scope of IEC
+authorizations by posting to the BIS website rather than by publishing the update in the federal
+register. However, companies would be required to constantly check this page for updates in
+order to become aware of changes to the scope of IEC. Google asks that BIS use one of its
+existing email lists or establish a new one to inform exporters of these changes.
+
+Given the complexity of the information presented in license exception IEC, it is likely that
+companies will seek to automate aspects of their compliance with these rules. Manually parsing
+the information from a PDF is time-consuming and prone to human error. As an alternative,
+Google asks that BIS provide the list in formats that can more easily be ingested into
+compliance systems. For example, BIS could publish CSV or XML files that list the eligible items
+for each country (standardized using ISO country codes). For reference, we note that the Treasury Department’s Office of Foreign Assets Control maintains its various lists of restricted
+parties in a variety of formats.
+
+Technical comments on the new quantum computing controls
+We appreciate that these controls reflect alignment with like-minded countries, and as noted
+below this alignment is important for the success of US industry. Nevertheless, we urge BIS to
+consider future updates to the control thresholds, ideally in coordination with other countries.
+
+Regarding the quantum computer controls (ECCN 4A906.a), the structure is not reflective of the
+applicable risks of quantum computers. The focus on physical qubits distracts from the reality
+that logical qubits (and the error rates of those logical qubits) will be the relevant metric for
+determining whether a quantum computer is effective, including for applications with national
+security impact.
+
+Finally, controls on CryoCMOS are premature given the nascent stage of development for those
+technologies, and the controls under 3A906.a will dramatically impede development. Most
+CryoCMOS development currently occurs in academia, and the industry is more developed in
+Asia than in the United States and Europe, so restricting exports is likely to harm our industry
+more than that of U.S. adversaries.
+
+
+
+
+
+
+
