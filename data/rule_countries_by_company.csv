@@ -1,0 +1,21 @@
+﻿entity,Amazon,D-Wave,Google,IBM,IonQ
+Australia,0,1,0,1,0
+Austria,0,0,0,0,1
+Canada,0,3,0,1,4
+China,0,0,0,0,2
+France,1,0,0,1,0
+Germany,0,1,1,3,0
+Italy,0,6,0,0,2
+Japan,0,7,3,2,0
+Korea,0,0,0,1,6
+Netherlands,0,0,0,1,0
+Romania,0,0,0,0,4
+Russia,0,0,0,0,1
+Singapore,0,0,0,0,1
+Slovakia,0,0,0,0,6
+South Korea,0,0,0,1,5
+Sweden,0,0,0,0,1
+Switzerland,0,0,0,0,7
+Taiwan,0,0,2,0,0
+United Kingdom,1,1,2,1,7
+United States,1,15,17,7,14

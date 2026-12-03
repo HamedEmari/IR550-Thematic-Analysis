@@ -1,0 +1,141 @@
+﻿entity,total_passages,Amazon,D-Wave,Google,IBM,IonQ
+IBM,26,0,0,0,26,0
+IonQ,22,0,0,0,0,22
+D-Wave,21,0,21,0,0,0
+AWS,14,14,0,0,0,0
+Pasqal,13,0,0,0,13,0
+NVIDIA,12,4,0,0,8,0
+Fermilab,7,0,0,0,7,0
+QuantumBasel,6,0,0,0,0,6
+Davidson Technologies,5,0,5,0,0,0
+SK Telecom,5,0,0,0,0,5
+Element Six,4,4,0,0,0,0
+QuEra,4,4,0,0,0,0
+Airbus,3,2,0,0,0,1
+CMC Microsystems,3,0,0,0,0,3
+JT,3,0,3,0,0,0
+Q-Alliance,3,0,3,0,0,0
+QodeX,3,0,0,0,3,0
+Sandia National Laboratories,3,0,0,0,0,3
+Slovak Academy of Sciences,3,0,0,0,0,3
+ARLIS,2,0,0,0,0,2
+AWS Center for Quantum Networking,2,2,0,0,0,0
+BMW Group,2,2,0,0,0,0
+Carahsoft,2,0,2,0,0,0
+Cleveland Clinic,2,0,0,0,2,0
+Google,2,0,0,2,0,0
+HSBC,2,0,0,0,2,0
+IBM Quantum,2,0,0,0,2,0
+ID Quantique,2,0,0,0,0,2
+IDQ,2,0,0,0,0,2
+NRC,2,0,2,0,0,0
+pharmaceutical division of Japan Tobacco Inc.,2,0,2,0,0,0
+RIKEN,2,0,0,0,2,0
+Sandia,2,0,0,0,0,2
+SQK,2,0,0,0,2,0
+SQT,2,0,2,0,0,0
+universities,2,0,0,0,2,0
+University of Cambridge,2,0,0,0,0,2
+University of Chicago,2,0,0,2,0,0
+University of Tokyo,2,0,0,2,0,0
+12 Romanian universities,1,0,0,0,0,1
+academic and industry partners,1,0,0,0,1,0
+academic partners,1,0,0,0,1,0
+academic partners in the U.S. and Europe,1,1,0,0,0,0
+additional public and private stakeholders,1,0,0,0,0,1
+Amazon Advanced Solutions Lab,1,1,0,0,0,0
+Amazon Quantum Solutions Lab,1,1,0,0,0,0
+Amazon Web Services (AWS),1,1,0,0,0,0
+AP+,1,0,0,0,1,0
+Atlantic Quantum,1,0,0,1,0,0
+Boeing,1,0,0,0,1,0
+broader research community,1,0,0,0,1,0
+Cambridge,1,0,0,0,0,1
+Cambridge Quantum Computing,1,0,0,1,0,0
+Canadian Microelectronics Corporation,1,0,0,0,0,1
+Carahsoft Technology Corp.,1,0,1,0,0,0
+CCRM Nordic,1,0,0,0,0,1
+Central Pharma Research Institute,1,0,1,0,0,0
+Chugai,1,1,0,0,0,0
+"Chugai Pharmaceutical Co., Ltd.",1,1,0,0,0,0
+D-Wave Inc.,1,0,1,0,0,0
+"Davidson Technologies, Inc.",1,0,1,0,0,0
+Einride,1,0,0,0,0,1
+EPAA,1,0,0,0,1,0
+FABrIC Quantum Computing Sandbox,1,0,0,0,0,1
+FAEST team,1,0,0,0,1,0
+Fermi National Accelerator Laboratory,1,0,0,0,1,0
+Fermilab’s Superconducting Quantum Materials and Systems (SQMS) Center,1,0,0,0,1,0
+Fraunhofer-Gesellschaft,1,0,0,0,1,0
+Geneva Science and Diplomacy Anticipator,1,0,0,1,0,0
+GESDA,1,0,0,1,0,0
+Global Technology Applied Research team at JPMorgan Chase,1,1,0,0,0,0
+Google Quantum AI,1,0,0,1,0,0
+Google.org,1,0,0,1,0,0
+government of Italy,1,0,0,0,0,1
+GSMA,1,0,0,0,1,0
+Harvard,1,1,0,0,0,0
+Heisenberg Quantum Simulations,1,0,0,1,0,0
+Hyundai Motor,1,0,0,0,0,1
+Hyundai Motor Group,1,0,0,0,0,1
+"Institute of Physics, Slovak Academy of Sciences (IPSAS)",1,0,0,0,0,1
+IonQ Federal,1,0,0,0,0,1
+IonQ Inc.,1,0,1,0,0,0
+Italian government,1,0,0,0,0,1
+Japan Tobacco Inc.,1,0,1,0,0,0
+Japanese vendor,1,0,0,1,0,0
+JPMorgan Chase,1,1,0,0,0,0
+JPMorganChase,1,1,0,0,0,0
+JT's pharmaceutical division,1,0,1,0,0,0
+JT's Pharmaceutical Research Center,1,0,1,0,0,0
+Korea’s National Quantum Center of Excellence,1,0,0,0,0,1
+Linux Foundation,1,0,0,0,1,0
+Metropolitan Government of Busan,1,0,0,0,0,1
+MIT,1,1,0,0,0,0
+MITRE,1,0,0,0,1,0
+Mitsubishi Chemical,1,0,0,0,1,0
+NASA,1,0,0,1,0,0
+National Quantum Algorithm Center,1,0,0,0,1,0
+National University of Science and Technology POLITEHNICA Bucharest,1,0,0,0,0,1
+NCCoE participants,1,0,0,0,1,0
+New Energy and Industrial Technology Development Organization (NEDO),1,0,0,0,1,0
+NQCC,1,0,0,1,0,0
+Open Quantum Institute,1,0,0,0,1,0
+open-source community,1,0,0,0,1,0
+other industry leaders,1,0,0,0,1,0
+other research institutions,1,0,0,0,1,0
+other research labs,1,0,0,0,1,0
+"others in government, industry, and academia",1,0,0,1,0,0
+PayPal,1,0,0,0,1,0
+Post-Quantum Cryptography Coalition,1,0,0,0,1,0
+PQCC,1,0,0,0,1,0
+QC Ware,1,0,0,1,0,0
+QodeX Quantum,1,0,0,0,1,0
+QSL,1,1,0,0,0,0
+Quantum Benchmark,1,0,0,1,0,0
+Quantum Computing Team at AWS,1,1,0,0,0,0
+Qubitekk,1,0,0,0,0,1
+QuEra Computing,1,1,0,0,0,0
+reseller partners,1,0,1,0,0,0
+RoEduNet,1,0,0,0,0,1
+seven research institutes,1,0,0,0,0,1
+Shionogi,1,0,1,0,0,0
+software partners,1,1,0,0,0,0
+SQMS Center,1,0,0,0,1,0
+Sungkyunkwan University (SKKU),1,0,0,0,0,1
+The Quantum Insider (TQI),1,1,0,0,0,0
+three national agencies,1,0,0,0,0,1
+U.S. Air Force Research Lab,1,0,0,0,0,1
+U.S. Air Force Research Lab (AFRL),1,0,0,0,0,1
+U.S. National Institute of Standards and Technology (NIST),1,0,0,1,0,0
+UK government,1,0,0,1,0,0
+UK National Quantum Computing Centre,1,0,0,1,0,0
+UMD,1,0,0,0,0,1
+universities and academic institutions,1,0,0,0,0,1
+University of Chicago’s Polsky Center,1,0,0,0,1,0
+University of Michigan,1,1,0,0,0,0
+University of Toronto,1,0,0,0,1,0
+University of Waterloo,1,0,0,0,1,0
+Vodafone,1,0,0,0,1,0
+XPRIZE,1,0,0,1,0,0
+Zapata Computing,1,0,0,1,0,0

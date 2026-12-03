@@ -1,0 +1,840 @@
+﻿passage_id,document_id,company,category,canonical_entity,interpretation
+AMAZON-001-P001,AMAZON-001,Amazon,institutions,NIST,mention_only
+AMAZON-001-P001,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P002,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P003,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,institutions,ETSI,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,institutions,ETSI Quantum Safe Cryptography Technical Committee,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,institutions,IETF,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,institutions,NCCoE,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,institutions,NIST,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,partners,MITRE,mention_only
+AMAZON-001-P004,AMAZON-001,Amazon,partners,Post-Quantum Cryptography Coalition,mention_only
+AMAZON-001-P005,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P006,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P007,AMAZON-001,Amazon,institutions,NIST,mention_only
+AMAZON-001-P007,AMAZON-001,Amazon,partners,AWS,mention_only
+AMAZON-001-P008,AMAZON-001,Amazon,institutions,IETF,mention_only
+AMAZON-001-P009,AMAZON-001,Amazon,institutions,IETF,mention_only
+AMAZON-010-P001,AMAZON-010,Amazon,partners,AWS,mention_only
+AMAZON-010-P001,AMAZON-010,Amazon,partners,Element Six,mention_only
+AMAZON-010-P003,AMAZON-010,Amazon,partners,Element Six,mention_only
+AMAZON-010-P004,AMAZON-010,Amazon,partners,AWS,mention_only
+AMAZON-010-P004,AMAZON-010,Amazon,partners,AWS Center for Quantum Networking,mention_only
+AMAZON-010-P009,AMAZON-010,Amazon,partners,AWS,mention_only
+AMAZON-010-P009,AMAZON-010,Amazon,partners,AWS Center for Quantum Networking,mention_only
+AMAZON-010-P009,AMAZON-010,Amazon,partners,Element Six,mention_only
+AMAZON-010-P011,AMAZON-010,Amazon,partners,AWS,mention_only
+AMAZON-010-P011,AMAZON-010,Amazon,partners,AWS Center for Quantum Networking,mention_only
+AMAZON-010-P011,AMAZON-010,Amazon,partners,Element Six,mention_only
+AMAZON-010-P012,AMAZON-010,Amazon,countries,United States,mention_only
+AMAZON-010-P012,AMAZON-010,Amazon,partners,AWS,mention_only
+AMAZON-010-P012,AMAZON-010,Amazon,partners,Element Six,mention_only
+AMAZON-002-P001,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P001,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P001,AMAZON-002,Amazon,partners,QuEra Computing,mention_only
+AMAZON-002-P002,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P003,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P003,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P004,AMAZON-002,Amazon,partners,Harvard,mention_only
+AMAZON-002-P004,AMAZON-002,Amazon,partners,MIT,mention_only
+AMAZON-002-P004,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P005,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P005,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P006,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P007,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P008,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P008,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P008,AMAZON-002,Amazon,partners,QuEra Computing,mention_only
+AMAZON-002-P009,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P010,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P011,AMAZON-002,Amazon,partners,AWS,mention_only
+AMAZON-002-P013,AMAZON-002,Amazon,partners,QuEra,mention_only
+AMAZON-002-P013,AMAZON-002,Amazon,partners,software partners,mention_only
+AMAZON-003-P001,AMAZON-003,Amazon,partners,AWS,mention_only
+AMAZON-003-P001,AMAZON-003,Amazon,partners,Amazon Web Services (AWS),mention_only
+AMAZON-003-P001,AMAZON-003,Amazon,partners,University of Michigan,mention_only
+AMAZON-003-P003,AMAZON-003,Amazon,partners,AWS,mention_only
+AMAZON-003-P006,AMAZON-003,Amazon,partners,NVIDIA,mention_only
+AMAZON-003-P011,AMAZON-003,Amazon,partners,AWS,mention_only
+AMAZON-003-P013,AMAZON-003,Amazon,partners,AWS,mention_only
+AMAZON-004-P001,AMAZON-004,Amazon,partners,Amazon Advanced Solutions Lab,mention_only
+AMAZON-004-P001,AMAZON-004,Amazon,partners,JPMorganChase,mention_only
+AMAZON-004-P002,AMAZON-004,Amazon,partners,Amazon Advanced Solutions Lab,mention_only
+AMAZON-004-P002,AMAZON-004,Amazon,partners,JPMorganChase,mention_only
+AMAZON-004-P004,AMAZON-004,Amazon,partners,QuEra,mention_only
+AMAZON-004-P012,AMAZON-004,Amazon,partners,QuEra,mention_only
+AMAZON-004-P014,AMAZON-004,Amazon,partners,QuEra,mention_only
+AMAZON-004-P016,AMAZON-004,Amazon,partners,QuEra,mention_only
+AMAZON-005-P001,AMAZON-005,Amazon,partners,AWS,mention_only
+AMAZON-005-P001,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P002,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P003,AMAZON-005,Amazon,partners,AWS,mention_only
+AMAZON-005-P003,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P004,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P005,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P007,AMAZON-005,Amazon,institutions,QED-C,mention_only
+AMAZON-005-P007,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P008,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P009,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P010,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P011,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P017,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P018,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-005-P019,AMAZON-005,Amazon,partners,IonQ,mention_only
+AMAZON-006-P002,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P002,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P007,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P007,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P008,AMAZON-006,Amazon,partners,IonQ,mention_only
+AMAZON-006-P008,AMAZON-006,Amazon,partners,QuEra,mention_only
+AMAZON-006-P009,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P009,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P010,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P011,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P012,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P018,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P018,AMAZON-006,Amazon,partners,IonQ,mention_only
+AMAZON-006-P018,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P020,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P023,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-006-P024,AMAZON-006,Amazon,partners,AWS,mention_only
+AMAZON-006-P024,AMAZON-006,Amazon,partners,NVIDIA,mention_only
+AMAZON-007-P002,AMAZON-007,Amazon,partners,AWS,mention_only
+AMAZON-007-P002,AMAZON-007,Amazon,partners,Amazon Web Services (AWS),mention_only
+AMAZON-007-P002,AMAZON-007,Amazon,partners,Chugai,mention_only
+AMAZON-007-P002,AMAZON-007,Amazon,partners,"Chugai Pharmaceutical Co., Ltd.",mention_only
+AMAZON-007-P004,AMAZON-007,Amazon,partners,AWS,mention_only
+AMAZON-007-P004,AMAZON-007,Amazon,partners,Chugai,mention_only
+AMAZON-007-P017,AMAZON-007,Amazon,partners,AWS,mention_only
+AMAZON-007-P017,AMAZON-007,Amazon,partners,Amazon Quantum Solutions Lab,mention_only
+AMAZON-008-P001,AMAZON-008,Amazon,partners,Airbus,mention_only
+AMAZON-008-P001,AMAZON-008,Amazon,partners,BMW Group,mention_only
+AMAZON-008-P002,AMAZON-008,Amazon,partners,AWS,mention_only
+AMAZON-008-P002,AMAZON-008,Amazon,partners,Airbus,mention_only
+AMAZON-008-P002,AMAZON-008,Amazon,partners,BMW Group,mention_only
+AMAZON-008-P002,AMAZON-008,Amazon,partners,Quantum Computing Team at AWS,mention_only
+AMAZON-008-P002,AMAZON-008,Amazon,partners,The Quantum Insider (TQI),mention_only
+AMAZON-008-P005,AMAZON-008,Amazon,countries,United Kingdom,mention_only
+AMAZON-008-P006,AMAZON-008,Amazon,countries,France,mention_only
+AMAZON-008-P011,AMAZON-008,Amazon,partners,AWS,mention_only
+AMAZON-008-P011,AMAZON-008,Amazon,partners,Airbus,mention_only
+AMAZON-008-P011,AMAZON-008,Amazon,partners,BMW Group,mention_only
+AMAZON-008-P012,AMAZON-008,Amazon,partners,AWS,mention_only
+AMAZON-008-P012,AMAZON-008,Amazon,partners,IonQ,mention_only
+AMAZON-008-P012,AMAZON-008,Amazon,partners,QuEra,mention_only
+AMAZON-009-P001,AMAZON-009,Amazon,partners,Amazon Quantum Solutions Lab,mention_only
+AMAZON-009-P001,AMAZON-009,Amazon,partners,JPMorgan Chase,mention_only
+AMAZON-009-P003,AMAZON-009,Amazon,partners,Amazon Quantum Solutions Lab,mention_only
+AMAZON-009-P003,AMAZON-009,Amazon,partners,Global Technology Applied Research team at JPMorgan Chase,mention_only
+AMAZON-009-P003,AMAZON-009,Amazon,partners,JPMorgan Chase,mention_only
+AMAZON-009-P003,AMAZON-009,Amazon,partners,QSL,mention_only
+AMAZON-009-P010,AMAZON-009,Amazon,partners,AWS,mention_only
+AMAZON-009-P011,AMAZON-009,Amazon,partners,JPMorgan Chase,mention_only
+DWAVE-001-P001,DWAVE-001,D-Wave,countries,United States,mention_only
+DWAVE-001-P001,DWAVE-001,D-Wave,partners,D-Wave,mention_only
+DWAVE-001-P002,DWAVE-001,D-Wave,countries,Japan,mention_only
+DWAVE-001-P002,DWAVE-001,D-Wave,countries,United States,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,countries,Australia,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,countries,Germany,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,countries,Japan,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,countries,United Kingdom,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,countries,United States,mention_only
+DWAVE-001-P003,DWAVE-001,D-Wave,partners,D-Wave,mention_only
+DWAVE-001-P005,DWAVE-001,D-Wave,countries,United States,mention_only
+DWAVE-010-P001,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P002,DWAVE-010,D-Wave,countries,Japan,mention_only
+DWAVE-010-P002,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P002,DWAVE-010,D-Wave,partners,Shionogi,mention_only
+DWAVE-010-P003,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P004,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P004,DWAVE-010,D-Wave,partners,Shionogi,mention_only
+DWAVE-010-P005,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P005,DWAVE-010,D-Wave,partners,Shionogi,mention_only
+DWAVE-010-P006,DWAVE-010,D-Wave,partners,D-Wave,mention_only
+DWAVE-010-P006,DWAVE-010,D-Wave,partners,Shionogi,mention_only
+DWAVE-010-P007,DWAVE-010,D-Wave,countries,Japan,mention_only
+DWAVE-010-P008,DWAVE-010,D-Wave,countries,Japan,mention_only
+DWAVE-010-P008,DWAVE-010,D-Wave,partners,Shionogi,mention_only
+DWAVE-002-P001,DWAVE-002,D-Wave,countries,Italy,mention_only
+DWAVE-002-P001,DWAVE-002,D-Wave,partners,D-Wave,mention_only
+DWAVE-002-P001,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P002,DWAVE-002,D-Wave,partners,D-Wave,mention_only
+DWAVE-002-P002,DWAVE-002,D-Wave,partners,Italian government,mention_only
+DWAVE-002-P002,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P003,DWAVE-002,D-Wave,countries,Italy,mention_only
+DWAVE-002-P003,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P004,DWAVE-002,D-Wave,countries,Italy,mention_only
+DWAVE-002-P004,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P005,DWAVE-002,D-Wave,countries,Italy,mention_only
+DWAVE-002-P005,DWAVE-002,D-Wave,partners,D-Wave,mention_only
+DWAVE-002-P005,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P006,DWAVE-002,D-Wave,partners,D-Wave,mention_only
+DWAVE-002-P006,DWAVE-002,D-Wave,partners,IonQ,mention_only
+DWAVE-002-P006,DWAVE-002,D-Wave,partners,IonQ Inc.,mention_only
+DWAVE-002-P006,DWAVE-002,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-002-P007,DWAVE-002,D-Wave,partners,D-Wave,mention_only
+DWAVE-003-P001,DWAVE-003,D-Wave,institutions,Volta Declaration,mention_only
+DWAVE-003-P001,DWAVE-003,D-Wave,partners,D-Wave,mention_only
+DWAVE-003-P001,DWAVE-003,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-003-P002,DWAVE-003,D-Wave,countries,Italy,mention_only
+DWAVE-003-P002,DWAVE-003,D-Wave,partners,Q-Alliance,mention_only
+DWAVE-003-P003,DWAVE-003,D-Wave,partners,D-Wave,mention_only
+DWAVE-003-P004,DWAVE-003,D-Wave,countries,Italy,mention_only
+DWAVE-003-P005,DWAVE-003,D-Wave,partners,D-Wave,mention_only
+DWAVE-004-P001,DWAVE-004,D-Wave,countries,Canada,mention_only
+DWAVE-004-P001,DWAVE-004,D-Wave,partners,D-Wave,mention_only
+DWAVE-004-P002,DWAVE-004,D-Wave,partners,D-Wave,mention_only
+DWAVE-004-P003,DWAVE-004,D-Wave,countries,Canada,mention_only
+DWAVE-004-P003,DWAVE-004,D-Wave,partners,D-Wave,mention_only
+DWAVE-004-P004,DWAVE-004,D-Wave,countries,Canada,mention_only
+DWAVE-005-P001,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-005-P001,DWAVE-005,D-Wave,partners,D-Wave,mention_only
+DWAVE-005-P002,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-005-P003,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-005-P003,DWAVE-005,D-Wave,partners,D-Wave,mention_only
+DWAVE-005-P004,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-005-P004,DWAVE-005,D-Wave,partners,D-Wave,mention_only
+DWAVE-005-P005,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-005-P005,DWAVE-005,D-Wave,partners,D-Wave,mention_only
+DWAVE-005-P005,DWAVE-005,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-005-P006,DWAVE-005,D-Wave,partners,D-Wave,mention_only
+DWAVE-005-P007,DWAVE-005,D-Wave,countries,United States,mention_only
+DWAVE-006-P001,DWAVE-006,D-Wave,countries,United States,mention_only
+DWAVE-006-P001,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P001,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P002,DWAVE-006,D-Wave,countries,United States,mention_only
+DWAVE-006-P002,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P002,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P003,DWAVE-006,D-Wave,countries,United States,mention_only
+DWAVE-006-P003,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P003,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P004,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P004,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P005,DWAVE-006,D-Wave,countries,United States,mention_only
+DWAVE-006-P005,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P005,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P006,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P006,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P007,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P007,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-006-P008,DWAVE-006,D-Wave,partners,D-Wave,mention_only
+DWAVE-006-P008,DWAVE-006,D-Wave,partners,Davidson Technologies,mention_only
+DWAVE-007-P001,DWAVE-007,D-Wave,countries,Japan,mention_only
+DWAVE-007-P001,DWAVE-007,D-Wave,partners,D-Wave,mention_only
+DWAVE-007-P001,DWAVE-007,D-Wave,partners,Japan Tobacco Inc.,mention_only
+DWAVE-007-P001,DWAVE-007,D-Wave,partners,pharmaceutical division of Japan Tobacco Inc.,mention_only
+DWAVE-007-P002,DWAVE-007,D-Wave,partners,D-Wave,mention_only
+DWAVE-007-P003,DWAVE-007,D-Wave,partners,D-Wave,mention_only
+DWAVE-007-P003,DWAVE-007,D-Wave,partners,JT's Pharmaceutical Research Center,mention_only
+DWAVE-007-P004,DWAVE-007,D-Wave,partners,D-Wave,mention_only
+DWAVE-007-P004,DWAVE-007,D-Wave,partners,JT's pharmaceutical division,mention_only
+DWAVE-008-P001,DWAVE-008,D-Wave,countries,Japan,mention_only
+DWAVE-008-P001,DWAVE-008,D-Wave,partners,D-Wave,mention_only
+DWAVE-008-P001,DWAVE-008,D-Wave,partners,Japan Tobacco Inc.,mention_only
+DWAVE-008-P001,DWAVE-008,D-Wave,partners,pharmaceutical division of Japan Tobacco Inc.,mention_only
+DWAVE-008-P002,DWAVE-008,D-Wave,partners,D-Wave,mention_only
+DWAVE-008-P003,DWAVE-008,D-Wave,partners,D-Wave,mention_only
+DWAVE-008-P004,DWAVE-008,D-Wave,partners,Central Pharma Research Institute,mention_only
+DWAVE-008-P004,DWAVE-008,D-Wave,partners,D-Wave,mention_only
+DWAVE-008-P005,DWAVE-008,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P002,DWAVE-009,D-Wave,partners,Carahsoft,mention_only
+DWAVE-009-P002,DWAVE-009,D-Wave,partners,Carahsoft Technology Corp.,mention_only
+DWAVE-009-P002,DWAVE-009,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P002,DWAVE-009,D-Wave,partners,NASA,mention_only
+DWAVE-009-P002,DWAVE-009,D-Wave,partners,reseller partners,mention_only
+DWAVE-009-P003,DWAVE-009,D-Wave,countries,United States,mention_only
+DWAVE-009-P003,DWAVE-009,D-Wave,partners,Carahsoft,mention_only
+DWAVE-009-P003,DWAVE-009,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P004,DWAVE-009,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P005,DWAVE-009,D-Wave,partners,Carahsoft,mention_only
+DWAVE-009-P005,DWAVE-009,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P006,DWAVE-009,D-Wave,partners,Carahsoft,mention_only
+DWAVE-009-P006,DWAVE-009,D-Wave,partners,D-Wave,mention_only
+DWAVE-009-P006,DWAVE-009,D-Wave,partners,reseller partners,mention_only
+GOOGLE-001-P001,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P002,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P002,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P002,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P003,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P003,GOOGLE-001,Google,partners,Google Quantum AI,mention_only
+GOOGLE-001-P005,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P005,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P006,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P006,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P007,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P007,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P009,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P010,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P011,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P012,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P013,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P013,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P013,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,countries,Japan,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,countries,Taiwan,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P014,GOOGLE-001,Google,partners,Japanese vendor,mention_only
+GOOGLE-001-P015,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P015,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P015,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P016,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P016,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P017,GOOGLE-001,Google,countries,Germany,mention_only
+GOOGLE-001-P017,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P017,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P018,GOOGLE-001,Google,countries,Taiwan,mention_only
+GOOGLE-001-P018,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P019,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P019,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P019,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P020,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P020,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P020,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P021,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P021,GOOGLE-001,Google,institutions,IEC,mention_only
+GOOGLE-001-P021,GOOGLE-001,Google,institutions,ISO,mention_only
+GOOGLE-001-P021,GOOGLE-001,Google,partners,Google,mention_only
+GOOGLE-001-P022,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-001-P022,GOOGLE-001,Google,institutions,BIS,mention_only
+GOOGLE-001-P024,GOOGLE-001,Google,countries,United States,mention_only
+GOOGLE-010-P010,GOOGLE-010,Google,partners,Google,mention_only
+GOOGLE-002-P001,GOOGLE-002,Google,countries,Japan,mention_only
+GOOGLE-002-P001,GOOGLE-002,Google,countries,United States,mention_only
+GOOGLE-002-P001,GOOGLE-002,Google,institutions,G7,mention_only
+GOOGLE-002-P002,GOOGLE-002,Google,countries,United States,mention_only
+GOOGLE-002-P002,GOOGLE-002,Google,partners,University of Chicago,mention_only
+GOOGLE-002-P002,GOOGLE-002,Google,partners,University of Tokyo,mention_only
+GOOGLE-002-P003,GOOGLE-002,Google,partners,Google,mention_only
+GOOGLE-002-P003,GOOGLE-002,Google,partners,Google Quantum AI,mention_only
+GOOGLE-002-P004,GOOGLE-002,Google,partners,Google,mention_only
+GOOGLE-002-P005,GOOGLE-002,Google,partners,Google,mention_only
+GOOGLE-002-P005,GOOGLE-002,Google,partners,Google Quantum AI,mention_only
+GOOGLE-002-P005,GOOGLE-002,Google,partners,University of Chicago,mention_only
+GOOGLE-002-P005,GOOGLE-002,Google,partners,University of Tokyo,mention_only
+GOOGLE-002-P006,GOOGLE-002,Google,partners,Google,mention_only
+GOOGLE-002-P008,GOOGLE-002,Google,countries,Japan,mention_only
+GOOGLE-002-P008,GOOGLE-002,Google,countries,United States,mention_only
+GOOGLE-002-P009,GOOGLE-002,Google,partners,Google,mention_only
+GOOGLE-002-P011,GOOGLE-002,Google,countries,United States,mention_only
+GOOGLE-003-P001,GOOGLE-003,Google,countries,United Kingdom,mention_only
+GOOGLE-003-P001,GOOGLE-003,Google,partners,Google,mention_only
+GOOGLE-003-P001,GOOGLE-003,Google,partners,NQCC,mention_only
+GOOGLE-003-P001,GOOGLE-003,Google,partners,UK National Quantum Computing Centre,mention_only
+GOOGLE-003-P002,GOOGLE-003,Google,countries,United Kingdom,mention_only
+GOOGLE-003-P002,GOOGLE-003,Google,partners,Google,mention_only
+GOOGLE-003-P002,GOOGLE-003,Google,partners,UK government,mention_only
+GOOGLE-003-P003,GOOGLE-003,Google,partners,Google,mention_only
+GOOGLE-003-P003,GOOGLE-003,Google,partners,NQCC,mention_only
+GOOGLE-004-P004,GOOGLE-004,Google,partners,Google,mention_only
+GOOGLE-004-P006,GOOGLE-004,Google,partners,Google,mention_only
+GOOGLE-004-P007,GOOGLE-004,Google,partners,Google,mention_only
+GOOGLE-004-P008,GOOGLE-004,Google,partners,Google,mention_only
+GOOGLE-004-P009,GOOGLE-004,Google,partners,Google,mention_only
+GOOGLE-004-P014,GOOGLE-004,Google,institutions,NIST,mention_only
+GOOGLE-005-P007,GOOGLE-005,Google,countries,United States,mention_only
+GOOGLE-005-P007,GOOGLE-005,Google,institutions,NIST,mention_only
+GOOGLE-005-P008,GOOGLE-005,Google,partners,Google,mention_only
+GOOGLE-005-P011,GOOGLE-005,Google,institutions,NIST,mention_only
+GOOGLE-005-P015,GOOGLE-005,Google,institutions,NIST,mention_only
+GOOGLE-005-P016,GOOGLE-005,Google,partners,Google,mention_only
+GOOGLE-005-P017,GOOGLE-005,Google,partners,Google,mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,countries,United States,mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,institutions,NIST,mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,partners,Google,mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,partners,Google Quantum AI,mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,partners,U.S. National Institute of Standards and Technology (NIST),mention_only
+GOOGLE-006-P001,GOOGLE-006,Google,partners,"others in government, industry, and academia",mention_only
+GOOGLE-006-P002,GOOGLE-006,Google,institutions,NIST,mention_only
+GOOGLE-006-P003,GOOGLE-006,Google,partners,Google,mention_only
+GOOGLE-006-P003,GOOGLE-006,Google,partners,Google Quantum AI,mention_only
+GOOGLE-006-P006,GOOGLE-006,Google,partners,Google,mention_only
+GOOGLE-006-P006,GOOGLE-006,Google,partners,Google Quantum AI,mention_only
+GOOGLE-006-P007,GOOGLE-006,Google,institutions,NIST,mention_only
+GOOGLE-006-P008,GOOGLE-006,Google,partners,Google,mention_only
+GOOGLE-006-P010,GOOGLE-006,Google,institutions,NIST,mention_only
+GOOGLE-007-P001,GOOGLE-007,Google,partners,XPRIZE,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,GESDA,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,Geneva Science and Diplomacy Anticipator,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,Google,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,Google Quantum AI,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,Google.org,mention_only
+GOOGLE-007-P002,GOOGLE-007,Google,partners,XPRIZE,mention_only
+GOOGLE-007-P003,GOOGLE-007,Google,institutions,UN SDGs,mention_only
+GOOGLE-007-P003,GOOGLE-007,Google,institutions,United Nations,mention_only
+GOOGLE-007-P003,GOOGLE-007,Google,partners,Google,mention_only
+GOOGLE-007-P003,GOOGLE-007,Google,partners,Google Quantum AI,mention_only
+GOOGLE-007-P003,GOOGLE-007,Google,partners,Google.org,mention_only
+GOOGLE-007-P004,GOOGLE-007,Google,partners,Google,mention_only
+GOOGLE-007-P005,GOOGLE-007,Google,partners,XPRIZE,mention_only
+GOOGLE-007-P006,GOOGLE-007,Google,partners,XPRIZE,mention_only
+GOOGLE-007-P008,GOOGLE-007,Google,institutions,UN SDGs,mention_only
+GOOGLE-007-P008,GOOGLE-007,Google,partners,Google,mention_only
+GOOGLE-007-P009,GOOGLE-007,Google,partners,XPRIZE,mention_only
+GOOGLE-008-P001,GOOGLE-008,Google,partners,Google,mention_only
+GOOGLE-008-P001,GOOGLE-008,Google,partners,Google Quantum AI,mention_only
+GOOGLE-008-P002,GOOGLE-008,Google,partners,Atlantic Quantum,mention_only
+GOOGLE-008-P002,GOOGLE-008,Google,partners,Google,mention_only
+GOOGLE-008-P002,GOOGLE-008,Google,partners,Google Quantum AI,mention_only
+GOOGLE-008-P002,GOOGLE-008,Google,partners,MIT,mention_only
+GOOGLE-008-P003,GOOGLE-008,Google,partners,Atlantic Quantum,mention_only
+GOOGLE-008-P003,GOOGLE-008,Google,partners,Google,mention_only
+GOOGLE-009-P002,GOOGLE-009,Google,partners,Google,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,Cambridge Quantum Computing,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,Heisenberg Quantum Simulations,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,NASA,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,QC Ware,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,Quantum Benchmark,mention_only
+GOOGLE-009-P005,GOOGLE-009,Google,partners,Zapata Computing,mention_only
+GOOGLE-009-P007,GOOGLE-009,Google,partners,Google,mention_only
+IBM-001-P001,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P002,IBM-001,IBM,countries,United States,mention_only
+IBM-001-P002,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P003,IBM-001,IBM,countries,United States,mention_only
+IBM-001-P003,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P004,IBM-001,IBM,countries,United States,mention_only
+IBM-001-P004,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P005,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P008,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P009,IBM-001,IBM,countries,Canada,mention_only
+IBM-001-P009,IBM-001,IBM,countries,Germany,mention_only
+IBM-001-P009,IBM-001,IBM,countries,Japan,mention_only
+IBM-001-P009,IBM-001,IBM,countries,Korea,mention_only
+IBM-001-P009,IBM-001,IBM,countries,South Korea,mention_only
+IBM-001-P009,IBM-001,IBM,countries,United States,mention_only
+IBM-001-P009,IBM-001,IBM,partners,Boeing,mention_only
+IBM-001-P009,IBM-001,IBM,partners,Cleveland Clinic,mention_only
+IBM-001-P009,IBM-001,IBM,partners,HSBC,mention_only
+IBM-001-P009,IBM-001,IBM,partners,IBM,mention_only
+IBM-001-P009,IBM-001,IBM,partners,IBM Quantum,mention_only
+IBM-001-P009,IBM-001,IBM,partners,Mitsubishi Chemical,mention_only
+IBM-001-P011,IBM-001,IBM,partners,IBM,mention_only
+IBM-010-P001,IBM-010,IBM,partners,Fermi National Accelerator Laboratory,mention_only
+IBM-010-P001,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P001,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P001,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P002,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P002,IBM-010,IBM,partners,Fermilab’s Superconducting Quantum Materials and Systems (SQMS) Center,mention_only
+IBM-010-P002,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P002,IBM-010,IBM,partners,IBM Quantum,mention_only
+IBM-010-P002,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P003,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P003,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P004,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P004,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P004,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P005,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P005,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P005,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P006,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P006,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P006,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P006,IBM-010,IBM,partners,SQMS Center,mention_only
+IBM-010-P008,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P008,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P008,IBM-010,IBM,partners,Pasqal,mention_only
+IBM-010-P008,IBM-010,IBM,partners,open-source community,mention_only
+IBM-010-P011,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P011,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P011,IBM-010,IBM,partners,RIKEN,mention_only
+IBM-010-P012,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-010-P012,IBM-010,IBM,partners,RIKEN,mention_only
+IBM-010-P013,IBM-010,IBM,partners,RIKEN,mention_only
+IBM-010-P014,IBM-010,IBM,countries,Japan,mention_only
+IBM-010-P014,IBM-010,IBM,partners,Cleveland Clinic,mention_only
+IBM-010-P014,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P014,IBM-010,IBM,partners,IBM Quantum,mention_only
+IBM-010-P014,IBM-010,IBM,partners,New Energy and Industrial Technology Development Organization (NEDO),mention_only
+IBM-010-P014,IBM-010,IBM,partners,RIKEN,mention_only
+IBM-010-P015,IBM-010,IBM,partners,Fermilab,mention_only
+IBM-010-P015,IBM-010,IBM,partners,IBM,mention_only
+IBM-010-P015,IBM-010,IBM,partners,NVIDIA,mention_only
+IBM-002-P002,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P004,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P005,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P006,IBM-002,IBM,countries,Australia,mention_only
+IBM-002-P006,IBM-002,IBM,countries,Netherlands,mention_only
+IBM-002-P006,IBM-002,IBM,countries,United Kingdom,mention_only
+IBM-002-P006,IBM-002,IBM,institutions,WEF,mention_only
+IBM-002-P007,IBM-002,IBM,institutions,WEF,mention_only
+IBM-002-P010,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P011,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P014,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P014,IBM-002,IBM,partners,IBM Quantum,mention_only
+IBM-002-P015,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P015,IBM-002,IBM,partners,IBM Quantum,mention_only
+IBM-002-P017,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P017,IBM-002,IBM,partners,IBM Quantum,mention_only
+IBM-002-P018,IBM-002,IBM,institutions,CERN,mention_only
+IBM-002-P018,IBM-002,IBM,partners,Geneva Science and Diplomacy Anticipator,mention_only
+IBM-002-P018,IBM-002,IBM,partners,IBM,mention_only
+IBM-002-P018,IBM-002,IBM,partners,Open Quantum Institute,mention_only
+IBM-002-P019,IBM-002,IBM,partners,IBM,mention_only
+IBM-003-P004,IBM-003,IBM,partners,IBM,mention_only
+IBM-003-P007,IBM-003,IBM,partners,IBM,mention_only
+IBM-003-P009,IBM-003,IBM,institutions,ANSI,mention_only
+IBM-003-P009,IBM-003,IBM,institutions,ETSI,mention_only
+IBM-003-P009,IBM-003,IBM,institutions,ISO,mention_only
+IBM-003-P009,IBM-003,IBM,institutions,NIST,mention_only
+IBM-003-P009,IBM-003,IBM,institutions,Standard development organizations,mention_only
+IBM-003-P009,IBM-003,IBM,partners,IBM,mention_only
+IBM-003-P009,IBM-003,IBM,partners,University of Toronto,mention_only
+IBM-003-P009,IBM-003,IBM,partners,University of Waterloo,mention_only
+IBM-003-P009,IBM-003,IBM,partners,other industry leaders,mention_only
+IBM-003-P014,IBM-003,IBM,institutions,NIST,mention_only
+IBM-003-P014,IBM-003,IBM,institutions,Standard development organizations,mention_only
+IBM-003-P018,IBM-003,IBM,countries,Germany,mention_only
+IBM-003-P018,IBM-003,IBM,countries,United States,mention_only
+IBM-003-P018,IBM-003,IBM,institutions,QED-C,mention_only
+IBM-003-P018,IBM-003,IBM,partners,Fraunhofer-Gesellschaft,mention_only
+IBM-003-P018,IBM-003,IBM,partners,IBM,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,ANSI,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,ANSI/ISA,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,Council on Cybersecurity,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,ISO,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,NIST,mention_only
+IBM-003-P019,IBM-003,IBM,institutions,Standard development organizations,mention_only
+IBM-004-P001,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P002,IBM-004,IBM,countries,United States,mention_only
+IBM-004-P002,IBM-004,IBM,institutions,NIST,mention_only
+IBM-004-P002,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P003,IBM-004,IBM,institutions,NIST,mention_only
+IBM-004-P004,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P004,IBM-004,IBM,partners,IBM Quantum,mention_only
+IBM-004-P007,IBM-004,IBM,partners,AP+,mention_only
+IBM-004-P007,IBM-004,IBM,partners,EPAA,mention_only
+IBM-004-P007,IBM-004,IBM,partners,HSBC,mention_only
+IBM-004-P007,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P007,IBM-004,IBM,partners,PayPal,mention_only
+IBM-004-P010,IBM-004,IBM,institutions,GSMA,mention_only
+IBM-004-P010,IBM-004,IBM,partners,GSMA,mention_only
+IBM-004-P010,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P010,IBM-004,IBM,partners,Vodafone,mention_only
+IBM-004-P012,IBM-004,IBM,institutions,NCCoE,mention_only
+IBM-004-P012,IBM-004,IBM,institutions,NIST,mention_only
+IBM-004-P012,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P012,IBM-004,IBM,partners,NCCoE participants,mention_only
+IBM-004-P013,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P013,IBM-004,IBM,partners,MITRE,mention_only
+IBM-004-P013,IBM-004,IBM,partners,PQCC,mention_only
+IBM-004-P013,IBM-004,IBM,partners,Post-Quantum Cryptography Coalition,mention_only
+IBM-004-P014,IBM-004,IBM,partners,IBM,mention_only
+IBM-004-P014,IBM-004,IBM,partners,IBM Quantum,mention_only
+IBM-004-P014,IBM-004,IBM,partners,Linux Foundation,mention_only
+IBM-004-P014,IBM-004,IBM,partners,open-source community,mention_only
+IBM-005-P001,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P001,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P002,IBM-005,IBM,countries,United States,mention_only
+IBM-005-P002,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P002,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P003,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P003,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P004,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P004,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P004,IBM-005,IBM,partners,other research institutions,mention_only
+IBM-005-P006,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P008,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P008,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P009,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P009,IBM-005,IBM,partners,FAEST team,mention_only
+IBM-005-P009,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P010,IBM-005,IBM,institutions,NIST,mention_only
+IBM-005-P010,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P010,IBM-005,IBM,partners,other research labs,mention_only
+IBM-005-P011,IBM-005,IBM,partners,IBM,mention_only
+IBM-005-P012,IBM-005,IBM,institutions,NIST,mention_only
+IBM-006-P001,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P001,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-006-P002,IBM-006,IBM,countries,Germany,mention_only
+IBM-006-P002,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P002,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-006-P003,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P003,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-006-P004,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P004,IBM-006,IBM,partners,IBM Quantum,mention_only
+IBM-006-P004,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-006-P005,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P005,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-006-P006,IBM-006,IBM,partners,IBM,mention_only
+IBM-006-P007,IBM-006,IBM,partners,Pasqal,mention_only
+IBM-007-P001,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P001,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P002,IBM-007,IBM,countries,France,mention_only
+IBM-007-P002,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P002,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P003,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P003,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P005,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P005,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P006,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P006,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P007,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P007,IBM-007,IBM,partners,IBM Quantum,mention_only
+IBM-007-P007,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P008,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P008,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-007-P009,IBM-007,IBM,partners,IBM,mention_only
+IBM-007-P009,IBM-007,IBM,partners,Pasqal,mention_only
+IBM-008-P001,IBM-008,IBM,partners,IBM,mention_only
+IBM-008-P002,IBM-008,IBM,partners,IBM,mention_only
+IBM-008-P003,IBM-008,IBM,partners,IBM,mention_only
+IBM-008-P004,IBM-008,IBM,partners,IBM,mention_only
+IBM-008-P005,IBM-008,IBM,partners,IBM,mention_only
+IBM-009-P001,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P002,IBM-009,IBM,partners,QodeX,mention_only
+IBM-009-P002,IBM-009,IBM,partners,QodeX Quantum,mention_only
+IBM-009-P004,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P004,IBM-009,IBM,partners,QodeX,mention_only
+IBM-009-P005,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P005,IBM-009,IBM,partners,QodeX,mention_only
+IBM-009-P005,IBM-009,IBM,partners,QodeX Quantum,mention_only
+IBM-009-P006,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P007,IBM-009,IBM,partners,University of Chicago,mention_only
+IBM-009-P007,IBM-009,IBM,partners,University of Chicago’s Polsky Center,mention_only
+IBM-009-P008,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P011,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P011,IBM-009,IBM,partners,IBM Quantum,mention_only
+IBM-009-P011,IBM-009,IBM,partners,National Quantum Algorithm Center,mention_only
+IBM-009-P012,IBM-009,IBM,partners,IBM,mention_only
+IBM-009-P012,IBM-009,IBM,partners,National Quantum Algorithm Center,mention_only
+IBM-009-P012,IBM-009,IBM,partners,QodeX,mention_only
+IONQ-001-P001,IONQ-001,IonQ,countries,United Kingdom,mention_only
+IONQ-001-P001,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-001-P002,IONQ-001,IonQ,countries,United Kingdom,mention_only
+IONQ-001-P002,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-001-P002,IONQ-001,IonQ,partners,University of Cambridge,mention_only
+IONQ-001-P003,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-001-P004,IONQ-001,IonQ,countries,United Kingdom,mention_only
+IONQ-001-P004,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-001-P005,IONQ-001,IonQ,countries,United Kingdom,mention_only
+IONQ-001-P005,IONQ-001,IonQ,partners,University of Cambridge,mention_only
+IONQ-001-P006,IONQ-001,IonQ,countries,United Kingdom,mention_only
+IONQ-001-P006,IONQ-001,IonQ,partners,NQCC,mention_only
+IONQ-001-P006,IONQ-001,IonQ,partners,University of Cambridge,mention_only
+IONQ-001-P008,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-001-P009,IONQ-001,IonQ,partners,IonQ,mention_only
+IONQ-010-P001,IONQ-010,IonQ,countries,Canada,mention_only
+IONQ-010-P001,IONQ-010,IonQ,partners,CMC Microsystems,mention_only
+IONQ-010-P001,IONQ-010,IonQ,partners,IonQ,mention_only
+IONQ-010-P002,IONQ-010,IonQ,partners,FABrIC Quantum Computing Sandbox,mention_only
+IONQ-010-P002,IONQ-010,IonQ,partners,IonQ,mention_only
+IONQ-010-P003,IONQ-010,IonQ,countries,Canada,mention_only
+IONQ-010-P003,IONQ-010,IonQ,partners,CMC Microsystems,mention_only
+IONQ-010-P003,IONQ-010,IonQ,partners,FABrIC Quantum Computing Sandbox,mention_only
+IONQ-010-P003,IONQ-010,IonQ,partners,IonQ,mention_only
+IONQ-010-P004,IONQ-010,IonQ,countries,Canada,mention_only
+IONQ-010-P004,IONQ-010,IonQ,partners,CMC Microsystems,mention_only
+IONQ-010-P004,IONQ-010,IonQ,partners,IonQ,mention_only
+IONQ-010-P005,IONQ-010,IonQ,countries,Canada,mention_only
+IONQ-010-P005,IONQ-010,IonQ,partners,FABrIC Quantum Computing Sandbox,mention_only
+IONQ-010-P005,IONQ-010,IonQ,partners,IonQ,mention_only
+IONQ-010-P006,IONQ-010,IonQ,partners,CMC Microsystems,mention_only
+IONQ-002-P001,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P001,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P001,IONQ-002,IonQ,partners,SK Telecom,mention_only
+IONQ-002-P002,IONQ-002,IonQ,countries,Austria,mention_only
+IONQ-002-P002,IONQ-002,IonQ,countries,Korea,mention_only
+IONQ-002-P002,IONQ-002,IonQ,countries,South Korea,mention_only
+IONQ-002-P002,IONQ-002,IonQ,countries,Switzerland,mention_only
+IONQ-002-P002,IONQ-002,IonQ,countries,United States,mention_only
+IONQ-002-P002,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P002,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P002,IONQ-002,IonQ,partners,SK Telecom,mention_only
+IONQ-002-P003,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P003,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P004,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P004,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P004,IONQ-002,IonQ,partners,SK Telecom,mention_only
+IONQ-002-P005,IONQ-002,IonQ,countries,Korea,mention_only
+IONQ-002-P005,IONQ-002,IonQ,countries,South Korea,mention_only
+IONQ-002-P005,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P005,IONQ-002,IonQ,partners,SK Telecom,mention_only
+IONQ-002-P006,IONQ-002,IonQ,countries,Korea,mention_only
+IONQ-002-P006,IONQ-002,IonQ,countries,Singapore,mention_only
+IONQ-002-P006,IONQ-002,IonQ,countries,South Korea,mention_only
+IONQ-002-P006,IONQ-002,IonQ,institutions,EuroQCI,mention_only
+IONQ-002-P006,IONQ-002,IonQ,institutions,Europe’s quantum communications infrastructure (EuroQCI),mention_only
+IONQ-002-P006,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P007,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P007,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P008,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P008,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P009,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P010,IONQ-002,IonQ,countries,United States,mention_only
+IONQ-002-P010,IONQ-002,IonQ,partners,ID Quantique,mention_only
+IONQ-002-P010,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P010,IONQ-002,IonQ,partners,Qubitekk,mention_only
+IONQ-002-P011,IONQ-002,IonQ,countries,Korea,mention_only
+IONQ-002-P011,IONQ-002,IonQ,countries,South Korea,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,Hyundai Motor,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,Hyundai Motor Group,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,IonQ,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,Metropolitan Government of Busan,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,SK Telecom,mention_only
+IONQ-002-P011,IONQ-002,IonQ,partners,Sungkyunkwan University (SKKU),mention_only
+IONQ-003-P001,IONQ-003,IonQ,countries,United States,mention_only
+IONQ-003-P001,IONQ-003,IonQ,partners,IonQ,mention_only
+IONQ-003-P002,IONQ-003,IonQ,partners,ID Quantique,mention_only
+IONQ-003-P002,IONQ-003,IonQ,partners,IonQ,mention_only
+IONQ-003-P002,IONQ-003,IonQ,partners,Qubitekk,mention_only
+IONQ-003-P003,IONQ-003,IonQ,countries,United States,mention_only
+IONQ-003-P003,IONQ-003,IonQ,partners,ARLIS,mention_only
+IONQ-003-P003,IONQ-003,IonQ,partners,IonQ,mention_only
+IONQ-003-P003,IONQ-003,IonQ,partners,Qubitekk,mention_only
+IONQ-003-P004,IONQ-003,IonQ,partners,IonQ,mention_only
+IONQ-003-P005,IONQ-003,IonQ,countries,Korea,mention_only
+IONQ-003-P005,IONQ-003,IonQ,countries,South Korea,mention_only
+IONQ-003-P005,IONQ-003,IonQ,institutions,EuroQCI,mention_only
+IONQ-003-P005,IONQ-003,IonQ,institutions,Europe’s quantum communications infrastructure (EuroQCI),mention_only
+IONQ-003-P005,IONQ-003,IonQ,partners,ID Quantique,mention_only
+IONQ-003-P005,IONQ-003,IonQ,partners,IonQ,mention_only
+IONQ-003-P005,IONQ-003,IonQ,partners,Qubitekk,mention_only
+IONQ-004-P001,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P001,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P002,IONQ-004,IonQ,countries,Switzerland,mention_only
+IONQ-004-P002,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P002,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P003,IONQ-004,IonQ,countries,Switzerland,mention_only
+IONQ-004-P003,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P003,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P004,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P004,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P005,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P005,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P006,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P006,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P007,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P007,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P008,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P008,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-004-P009,IONQ-004,IonQ,countries,Sweden,mention_only
+IONQ-004-P009,IONQ-004,IonQ,countries,Switzerland,mention_only
+IONQ-004-P009,IONQ-004,IonQ,countries,United Kingdom,mention_only
+IONQ-004-P009,IONQ-004,IonQ,institutions,European Union,mention_only
+IONQ-004-P009,IONQ-004,IonQ,partners,CCRM Nordic,mention_only
+IONQ-004-P009,IONQ-004,IonQ,partners,Einride,mention_only
+IONQ-004-P009,IONQ-004,IonQ,partners,ID Quantique,mention_only
+IONQ-004-P009,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P010,IONQ-004,IonQ,countries,Switzerland,mention_only
+IONQ-004-P010,IONQ-004,IonQ,partners,D-Wave,mention_only
+IONQ-004-P010,IONQ-004,IonQ,partners,IBM,mention_only
+IONQ-004-P010,IONQ-004,IonQ,partners,IonQ,mention_only
+IONQ-004-P010,IONQ-004,IonQ,partners,QuantumBasel,mention_only
+IONQ-005-P002,IONQ-005,IonQ,countries,United States,mention_only
+IONQ-005-P002,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-005-P002,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P002,IONQ-005,IonQ,partners,Sandia National Laboratories,mention_only
+IONQ-005-P003,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-005-P003,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P003,IONQ-005,IonQ,partners,Sandia National Laboratories,mention_only
+IONQ-005-P004,IONQ-005,IonQ,countries,United States,mention_only
+IONQ-005-P004,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-005-P004,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P004,IONQ-005,IonQ,partners,Sandia National Laboratories,mention_only
+IONQ-005-P005,IONQ-005,IonQ,countries,United States,mention_only
+IONQ-005-P005,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-005-P005,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P006,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-005-P006,IONQ-005,IonQ,partners,IonQ Federal,mention_only
+IONQ-005-P006,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P007,IONQ-005,IonQ,countries,United States,mention_only
+IONQ-005-P007,IONQ-005,IonQ,partners,Sandia,mention_only
+IONQ-005-P007,IONQ-005,IonQ,partners,Sandia National Laboratories,mention_only
+IONQ-005-P008,IONQ-005,IonQ,partners,IonQ,mention_only
+IONQ-006-P001,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P001,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P002,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P002,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P003,IONQ-006,IonQ,countries,United States,mention_only
+IONQ-006-P003,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P004,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P004,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P005,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P006,IONQ-006,IonQ,countries,United States,mention_only
+IONQ-006-P006,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P006,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P007,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P007,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P008,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P008,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-006-P009,IONQ-006,IonQ,countries,United States,mention_only
+IONQ-006-P009,IONQ-006,IonQ,partners,ARLIS,mention_only
+IONQ-006-P009,IONQ-006,IonQ,partners,IonQ,mention_only
+IONQ-006-P009,IONQ-006,IonQ,partners,Qubitekk,mention_only
+IONQ-007-P001,IONQ-007,IonQ,partners,IonQ,mention_only
+IONQ-007-P001,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-007-P002,IONQ-007,IonQ,countries,Slovakia,mention_only
+IONQ-007-P002,IONQ-007,IonQ,partners,ID Quantique,mention_only
+IONQ-007-P002,IONQ-007,IonQ,partners,"Institute of Physics, Slovak Academy of Sciences (IPSAS)",mention_only
+IONQ-007-P002,IONQ-007,IonQ,partners,IonQ,mention_only
+IONQ-007-P002,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-007-P003,IONQ-007,IonQ,countries,Slovakia,mention_only
+IONQ-007-P003,IONQ-007,IonQ,institutions,EuroQCI,mention_only
+IONQ-007-P003,IONQ-007,IonQ,institutions,European Union,mention_only
+IONQ-007-P004,IONQ-007,IonQ,institutions,European Union,mention_only
+IONQ-007-P004,IONQ-007,IonQ,partners,IonQ,mention_only
+IONQ-007-P004,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-007-P006,IONQ-007,IonQ,countries,Slovakia,mention_only
+IONQ-007-P006,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-007-P007,IONQ-007,IonQ,countries,Slovakia,mention_only
+IONQ-007-P007,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-007-P008,IONQ-007,IonQ,countries,Italy,mention_only
+IONQ-007-P008,IONQ-007,IonQ,countries,Korea,mention_only
+IONQ-007-P008,IONQ-007,IonQ,countries,Switzerland,mention_only
+IONQ-007-P008,IONQ-007,IonQ,partners,IonQ,mention_only
+IONQ-007-P008,IONQ-007,IonQ,partners,Italian government,mention_only
+IONQ-007-P008,IONQ-007,IonQ,partners,Korea’s National Quantum Center of Excellence,mention_only
+IONQ-007-P008,IONQ-007,IonQ,partners,Q-Alliance,mention_only
+IONQ-007-P009,IONQ-007,IonQ,countries,Slovakia,mention_only
+IONQ-007-P009,IONQ-007,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-008-P001,IONQ-008,IonQ,countries,Romania,mention_only
+IONQ-008-P001,IONQ-008,IonQ,partners,IonQ,mention_only
+IONQ-008-P002,IONQ-008,IonQ,countries,China,mention_only
+IONQ-008-P002,IONQ-008,IonQ,partners,IonQ,mention_only
+IONQ-008-P003,IONQ-008,IonQ,countries,Romania,mention_only
+IONQ-008-P003,IONQ-008,IonQ,partners,IonQ,mention_only
+IONQ-008-P003,IONQ-008,IonQ,partners,National University of Science and Technology POLITEHNICA Bucharest,mention_only
+IONQ-008-P003,IONQ-008,IonQ,partners,RoEduNet,mention_only
+IONQ-008-P004,IONQ-008,IonQ,institutions,EuroQCI,mention_only
+IONQ-008-P004,IONQ-008,IonQ,partners,IonQ,mention_only
+IONQ-008-P005,IONQ-008,IonQ,countries,Romania,mention_only
+IONQ-008-P006,IONQ-008,IonQ,countries,Romania,mention_only
+IONQ-008-P006,IONQ-008,IonQ,institutions,EuroQCI,mention_only
+IONQ-008-P007,IONQ-008,IonQ,partners,12 Romanian universities,mention_only
+IONQ-008-P007,IONQ-008,IonQ,partners,ID Quantique,mention_only
+IONQ-008-P007,IONQ-008,IonQ,partners,seven research institutes,mention_only
+IONQ-008-P007,IONQ-008,IonQ,partners,three national agencies,mention_only
+IONQ-008-P008,IONQ-008,IonQ,countries,Italy,mention_only
+IONQ-008-P008,IONQ-008,IonQ,countries,Slovakia,mention_only
+IONQ-008-P008,IONQ-008,IonQ,countries,Switzerland,mention_only
+IONQ-008-P008,IONQ-008,IonQ,countries,United Kingdom,mention_only
+IONQ-008-P008,IONQ-008,IonQ,partners,IonQ,mention_only
+IONQ-008-P008,IONQ-008,IonQ,partners,Q-Alliance,mention_only
+IONQ-008-P008,IONQ-008,IonQ,partners,Slovak Academy of Sciences,mention_only
+IONQ-008-P008,IONQ-008,IonQ,partners,government of Italy,mention_only
+IONQ-009-P001,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P001,IONQ-009,IonQ,partners,IonQ,mention_only
+IONQ-009-P002,IONQ-009,IonQ,countries,United States,mention_only
+IONQ-009-P002,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P002,IONQ-009,IonQ,partners,IonQ,mention_only
+IONQ-009-P002,IONQ-009,IonQ,partners,U.S. Air Force Research Lab,mention_only
+IONQ-009-P002,IONQ-009,IonQ,partners,U.S. Air Force Research Lab (AFRL),mention_only
+IONQ-009-P003,IONQ-009,IonQ,countries,China,mention_only
+IONQ-009-P003,IONQ-009,IonQ,countries,Russia,mention_only
+IONQ-009-P003,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P003,IONQ-009,IonQ,partners,IonQ,mention_only
+IONQ-009-P004,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P005,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P005,IONQ-009,IonQ,partners,IonQ,mention_only
+IONQ-009-P005,IONQ-009,IonQ,partners,UMD,mention_only
+IONQ-009-P006,IONQ-009,IonQ,countries,United States,mention_only
+IONQ-009-P006,IONQ-009,IonQ,partners,Airbus,mention_only
+IONQ-009-P006,IONQ-009,IonQ,partners,Hyundai Motor,mention_only
+IONQ-009-P006,IONQ-009,IonQ,partners,IonQ,mention_only
+IONQ-009-P006,IONQ-009,IonQ,partners,U.S. Air Force Research Lab,mention_only
+IONQ-009-P007,IONQ-009,IonQ,countries,United States,mention_only
+IONQ-009-P007,IONQ-009,IonQ,partners,ARLIS,mention_only
+IONQ-009-P007,IONQ-009,IonQ,partners,UMD,mention_only
