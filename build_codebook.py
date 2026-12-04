@@ -224,8 +224,35 @@ def main():
         x = list(range(len(companies)))
         width = 0.18
         for j, theme in enumerate(THEMES):
-            values = [100 * company_theme[c, theme] / company_counts[c] for c in companies]
-            ax.bar([i + (j - 1.5) * width for i in x], values, width=width, label=theme)
+            values = [
+                100 * company_theme[c, theme] / company_counts[c]
+                for c in companies
+            ]
+
+            bars = ax.bar(
+                [i + (j - 1.5) * width for i in x],
+                values,
+                width=width,
+                label=theme
+            )
+
+            # Display percentages above bars
+            ax.bar_label(
+                bars,
+                fmt='%.1f%%',
+                padding=3,
+                fontsize=7,
+                rotation=90
+            )
+
+        ax.set_ylim(
+            0,
+            max(
+                100 * company_theme[c, theme] / company_counts[c]
+                for c in companies
+                for theme in THEMES
+            ) * 1.25
+        )
         ax.set_xticks(x, companies)
         ax.set_ylabel('Percentage of reviewed passages')
         ax.set_title('AI-coded major themes by publishing company')
@@ -234,21 +261,80 @@ def main():
         fig.savefig(RESULTS / 'themes_by_company.png', dpi=180)
         plt.close(fig)
 
-        for cat, stem in [('countries', 'countries_by_company'), ('institutions', 'institutions_by_company')]:
-            top = rows_by_category[cat][:20]
-            if not top:
-                continue
-            import numpy as np
-            values = np.array([[int(row[c]) for c in companies] for row in top])
-            fig, ax = plt.subplots(figsize=(10, max(5, 0.38 * len(top) + 1.5)))
-            im = ax.imshow(values, aspect='auto')
-            ax.set_xticks(range(len(companies)), companies)
-            ax.set_yticks(range(len(top)), [row['entity'] for row in top])
-            ax.set_title(f'AI-extracted {cat.replace("_", " ")} by company (top 20)')
-            fig.colorbar(im, ax=ax, label='Passages with extracted entity')
-            fig.tight_layout()
-            fig.savefig(RESULTS / f'{stem}.png', dpi=180)
-            plt.close(fig)
+    for cat, stem in [
+        ('countries', 'countries_by_company'),
+        ('institutions', 'institutions_by_company')
+    ]:
+        top = rows_by_category[cat][:20]
+
+        if not top:
+            continue
+
+        import numpy as np
+
+        values = np.array([
+            [int(row[c]) for c in companies]
+            for row in top
+        ])
+
+        fig, ax = plt.subplots(
+            figsize=(10, max(5, 0.38 * len(top) + 1.5))
+        )
+
+        # Mask zero values
+        masked = np.ma.masked_equal(values, 0)
+
+        # Make zero values transparent
+        cmap = plt.colormaps["viridis"].copy()
+        cmap.set_bad((1, 1, 1, 0))
+
+        # Create heatmap
+        im = ax.imshow(
+            masked,
+            aspect='auto',
+            cmap=cmap,
+            vmin=1
+        )
+
+        # Add numbers to nonzero cells
+        for i in range(values.shape[0]):
+            for j in range(values.shape[1]):
+                value = values[i, j]
+
+                if value > 0:
+                    ax.text(
+                        j, i, str(value),
+                        ha='center',
+                        va='center',
+                        color='white' if im.norm(value) < 0.6 else 'black',
+                        fontsize=9,
+                        fontweight='bold'
+                    )
+
+        ax.set_xticks(range(len(companies)), companies)
+        ax.set_yticks(
+            range(len(top)),
+            [row['entity'] for row in top]
+        )
+
+        ax.set_title(
+            f'AI-extracted {cat.replace("_", " ")} by company (top 20)'
+        )
+
+        fig.colorbar(
+            im,
+            ax=ax,
+            label='Passages with extracted entity'
+        )
+
+        fig.tight_layout()
+
+        fig.savefig(
+            RESULTS / f'{stem}.png',
+            dpi=180
+        )
+
+        plt.close(fig)
 
     print(f'Reviewed passages: {len(reviews)}')
     print(f'Candidate codebook entries: {len(candidate_rows)}')
