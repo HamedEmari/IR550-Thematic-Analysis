@@ -44,14 +44,40 @@ def plot_themes(counts, totals, companies):
     x = np.arange(len(companies))
     width = 0.8 / len(labels)
     fig, ax = plt.subplots(figsize=(11, 6))
+    all_rates = []
+
     for i, label in enumerate(labels):
-        rates = [100 * counts[("themes", label, c)] / totals[c] for c in companies]
-        ax.bar(x - 0.4 + width * (i + 0.5), rates, width, label=label)
+        rates = [
+            100 * counts[("themes", label, c)] / totals[c]
+            for c in companies
+        ]
+
+        all_rates.extend(rates)
+
+        bars = ax.bar(
+            x - 0.4 + width * (i + 0.5),
+            rates,
+            width,
+            label=label
+        )
+
+        # Show percentages above the bars
+        ax.bar_label(
+            bars,
+            labels=[f"{rate:.1f}%" if rate > 0 else "" for rate in rates],
+            padding=3,
+            rotation=90,
+            fontsize=8
+        )
+
     ax.set_xticks(x, companies)
     ax.set_ylabel("Passages mentioning theme (%)")
     ax.set_title("Thematic references by publishing company (rule-based)")
     ax.legend(fontsize=9)
-    ax.set_ylim(bottom=0)
+    ax.set_ylim(
+    0,
+    max(all_rates, default=0) * 1.25 if any(all_rates) else 1
+    )
     fig.tight_layout()
     fig.savefig(RESULTS / "themes_by_company.png", dpi=180)
     plt.close(fig)
@@ -76,8 +102,28 @@ def plot_entities(group, labels_dict, counts, companies, limit=15):
         for col in range(len(companies)):
             count = int(values[r, col])
             if count:
-                ax.text(col, r, str(count), ha="center", va="center", fontsize=8,
-                        color="white" if values[r, col] < values.max() * 0.55 else "black")
+                # Get color of the heatmap cell
+                red, green, blue, _ = im.cmap(im.norm(count))
+
+                # Calculate brightness
+                luminance = (
+                    0.2126 * red
+                    + 0.7152 * green
+                    + 0.0722 * blue
+                )
+
+                # Dark background = white text
+                # Light background = black text
+                text_color = "black" if luminance > 0.5 else "white"
+
+                ax.text(
+                    col, r, str(count),
+                    ha="center",
+                    va="center",
+                    fontsize=9,
+                    fontweight="bold",
+                    color=text_color
+                )
     fig.colorbar(im, ax=ax, label="Passages mentioning entity")
     fig.tight_layout()
     fig.savefig(RESULTS / f"{group}_by_company.png", dpi=180)
