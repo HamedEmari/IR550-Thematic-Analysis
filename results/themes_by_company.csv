@@ -1,0 +1,21 @@
+﻿label,company,passage_count,total_company_passages,percent_of_company_passages
+IPR,Amazon,5,148,3.38
+IPR,D-Wave,1,63,1.59
+IPR,Google,15,116,12.93
+IPR,IBM,21,128,16.41
+IPR,IonQ,12,83,14.46
+Institutions,Amazon,5,148,3.38
+Institutions,D-Wave,0,63,0.0
+Institutions,Google,19,116,16.38
+Institutions,IBM,15,128,11.72
+Institutions,IonQ,0,83,0.0
+Cooperation,Amazon,14,148,9.46
+Cooperation,D-Wave,14,63,22.22
+Cooperation,Google,14,116,12.07
+Cooperation,IBM,24,128,18.75
+Cooperation,IonQ,28,83,33.73
+Governance & Security,Amazon,0,148,0.0
+Governance & Security,D-Wave,12,63,19.05
+Governance & Security,Google,11,116,9.48
+Governance & Security,IBM,0,128,0.0
+Governance & Security,IonQ,8,83,9.64

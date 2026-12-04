@@ -1,5 +1,7 @@
-"""Run: python extract.py  (requires: pip install openpyxl)
+"""
+python extract.py  (requires: pip install openpyxl)
 Reads Papers/<Company>/*.txt and quantum_50_sources.xlsx; writes data/passages.csv.
+
 """
 from pathlib import Path
 from openpyxl import load_workbook
@@ -27,7 +29,6 @@ rows = []
 seen = set()
 for path in sorted(PAPERS.rglob('*.txt')):
     company = path.parent.name
-    # Splits at the filename prefix ending in '-<rank>-'; works with Dwave-10-...
     match = re.match(r'^.+?-(\d+)-', path.name)
     if not match:
         raise ValueError(f'Filename must contain -rank-: {path}')

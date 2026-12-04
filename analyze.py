@@ -1,151 +1,146 @@
-"""Run website: streamlit run analyze.py
-Requires pip install streamlit pandas plotly; run python extract.py first.
-Click a bar or use the selector to inspect matching passage and original TXT.
+"""
+IR550 simple rule-based quantitative charts.
+Inputs: data/passages.csv and codebook.py
+Outputs: four PNG charts, four CSV count tables, and evidence_matches.csv in results/.
+
 """
 from pathlib import Path
-import csv
-import html
-import re
 from collections import Counter
+import csv
+import re
 
-import pandas as pd
-import plotly.express as px
-import streamlit as st
+import matplotlib.pyplot as plt
+import numpy as np
+
 from codebook import THEMES, COUNTRIES, INSTITUTIONS, ORGANIZATIONS
 
 ROOT = Path(__file__).resolve().parent
-CSV = ROOT / 'data' / 'passages.csv'
-st.set_page_config(page_title='IR550 Evidence Explorer', layout='wide')
-st.title('IR550 — Evidence Explorer')
-st.caption('Rule-based mentions only • each term counts once per passage • no AI')
+INPUT = ROOT / "data" / "passages.csv"
+RESULTS = ROOT / "results"
+GROUPS = {
+    "themes": THEMES,
+    "countries": COUNTRIES,
+    "institutions": INSTITUTIONS,
+    "organizations": ORGANIZATIONS,
+}
 
-if not CSV.exists():
-    st.error('First run: python extract.py')
-    st.stop()
 
-@st.cache_data
+def term_pattern(term):
+    """Match complete words/phrases; avoid matching e.g. US inside 'business'."""
+    escaped = re.escape(term).replace(r"\ ", r"\s+")
+    flags = 0 if term in {"US", "UK", "EU", "UN", "ISO", "BIS"} else re.IGNORECASE
+    return re.compile(r"(?<!\w)" + escaped + r"(?!\w)", flags)
 
-def load():
-    with CSV.open(encoding='utf-8-sig', newline='') as f:
-        return list(csv.DictReader(f))
 
-ROWS = load()
+def write_csv(path, fields, records):
+    with path.open("w", newline="", encoding="utf-8-sig") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(records)
 
-# Match complete words/phrases, not substrings inside other words.
-def patterns(aliases):
-    return [re.compile(r'(?<!\w)' + re.escape(a).replace(r'\ ', r'\s+') + r'(?!\w)',
-                       0 if a in {'US', 'UK', 'EU', 'UN', 'ISO', 'BIS'} else re.I)
-            for a in aliases if a]
 
-def spans(text, aliases):
-    result = set()
-    for p in patterns(aliases):
-        result.update((m.start(), m.end()) for m in p.finditer(text))
-    return sorted(result)
+def plot_themes(counts, totals, companies):
+    labels = list(THEMES)
+    x = np.arange(len(companies))
+    width = 0.8 / len(labels)
+    fig, ax = plt.subplots(figsize=(11, 6))
+    for i, label in enumerate(labels):
+        rates = [100 * counts[("themes", label, c)] / totals[c] for c in companies]
+        ax.bar(x - 0.4 + width * (i + 0.5), rates, width, label=label)
+    ax.set_xticks(x, companies)
+    ax.set_ylabel("Passages mentioning theme (%)")
+    ax.set_title("Thematic references by publishing company (rule-based)")
+    ax.legend(fontsize=9)
+    ax.set_ylim(bottom=0)
+    fig.tight_layout()
+    fig.savefig(RESULTS / "themes_by_company.png", dpi=180)
+    plt.close(fig)
 
-GROUPS = {'Themes': THEMES, 'Countries': COUNTRIES,
-          'Institutions': INSTITUTIONS, 'Organizations': ORGANIZATIONS}
 
-# One evidence record per (category, named item, passage).
-evidence = []
-for row in ROWS:
+def plot_entities(group, labels_dict, counts, companies, limit=15):
+    labels = sorted(labels_dict, key=lambda label: (-sum(counts[(group, label, c)] for c in companies), label))
+    labels = [label for label in labels if sum(counts[(group, label, c)] for c in companies) > 0][:limit]
+    if not labels:
+        print(f"No {group} matches; skipping chart")
+        return
+    values = np.array([[counts[(group, label, c)] for c in companies] for label in labels], dtype=float)
+    masked = np.ma.masked_equal(values, 0)
+    colormap = plt.colormaps["viridis"].copy()
+    colormap.set_bad("white")
+    fig, ax = plt.subplots(figsize=(10, max(5, 0.42 * len(labels) + 1)))
+    im = ax.imshow(masked, cmap=colormap, vmin=1, aspect="auto")
+    ax.set_xticks(np.arange(len(companies)), companies, rotation=30, ha="right")
+    ax.set_yticks(np.arange(len(labels)), labels)
+    ax.set_title(f"{group.title()} mentioned by company (rule-based)")
+    for r in range(len(labels)):
+        for col in range(len(companies)):
+            count = int(values[r, col])
+            if count:
+                ax.text(col, r, str(count), ha="center", va="center", fontsize=8,
+                        color="white" if values[r, col] < values.max() * 0.55 else "black")
+    fig.colorbar(im, ax=ax, label="Passages mentioning entity")
+    fig.tight_layout()
+    fig.savefig(RESULTS / f"{group}_by_company.png", dpi=180)
+    plt.close(fig)
+
+
+def main():
+    if not INPUT.exists():
+        raise SystemExit("Missing data/passages.csv; run python extract.py first")
+    with INPUT.open(newline="", encoding="utf-8-sig") as handle:
+        passages = list(csv.DictReader(handle))
+    if not passages:
+        raise SystemExit("No passages found")
+    RESULTS.mkdir(exist_ok=True, parents=True)
+    companies = sorted({row["company"] for row in passages})
+    totals = Counter(row["company"] for row in passages)
+    counts = Counter()
+    evidence = []
+    compiled = {
+        group: {label: [term_pattern(term) for term in terms] for label, terms in dictionary.items()}
+        for group, dictionary in GROUPS.items()
+    }
+    for row in passages:
+        company = row["company"]
+        passage = row["text"]
+        for group, dictionary in compiled.items():
+            for label, patterns in dictionary.items():
+                found = []
+                for pattern in patterns:
+                    found.extend(m.group(0) for m in pattern.finditer(passage))
+                if found:
+                    counts[(group, label, company)] += 1  # once per passage, not per occurrence
+                    evidence.append({
+                        "group": group,
+                        "label": label,
+                        "company": company,
+                        "passage_id": row["passage_id"],
+                        "document_id": row["document_id"],
+                        "file_path": row["file_path"],
+                        "matched_terms": "; ".join(sorted(set(found), key=str.lower)),
+                        "text": passage,
+                    })
+
+    write_csv(RESULTS / "evidence_matches.csv",
+              ["group", "label", "company", "passage_id", "document_id", "file_path", "matched_terms", "text"], evidence)
     for group, dictionary in GROUPS.items():
-        for label, aliases in dictionary.items():
-            if spans(row['text'], aliases):
-                evidence.append({'group': group, 'label': label,
-                                 'company': row['company'], 'passage_id': row['passage_id']})
+        records = [{
+            "label": label,
+            "company": company,
+            "passage_count": counts[(group, label, company)],
+            "total_company_passages": totals[company],
+            "percent_of_company_passages": round(100 * counts[(group, label, company)] / totals[company], 2),
+        } for label in dictionary for company in companies]
+        write_csv(RESULTS / f"{group}_by_company.csv",
+                  ["label", "company", "passage_count", "total_company_passages", "percent_of_company_passages"], records)
 
-st.metric('Documents', len({r['document_id'] for r in ROWS}))
-st.metric('Passages', len(ROWS))
-kind = st.radio('Explore', list(GROUPS), horizontal=True)
-companies = sorted({r['company'] for r in ROWS})
-selected_companies = st.multiselect('Publishing companies', companies, default=companies)
-filtered = [e for e in evidence if e['group'] == kind and e['company'] in selected_companies]
-count = Counter((e['label'], e['company']) for e in filtered)
-labels = sorted({e['label'] for e in filtered}, key=lambda x: -sum(count[(x,c)] for c in companies))
-if not labels:
-    st.info('No matching terms for these filters.')
-    st.stop()
+    plot_themes(counts, totals, companies)
+    for group in ("countries", "institutions", "organizations"):
+        plot_entities(group, GROUPS[group], counts, companies)
+    print(f"Analyzed {len(passages)} passages from {len(companies)} companies.")
+    print(f"Saved PNG charts and CSV tables in: {RESULTS}")
+    print(f"Saved {len(evidence)} evidence links in results/evidence_matches.csv")
 
-chart_rows = [{'item': label, 'company': company, 'passages': count[(label,company)]}
-              for label in labels for company in selected_companies if count[(label,company)] > 0]
-chart_data = pd.DataFrame(chart_rows)
-fig = px.bar(chart_data, x='passages', y='item', color='company',
-             orientation='h', barmode='group', height=max(400, 27*len(labels) + 120))
-fig.update_layout(yaxis={'categoryorder':'array', 'categoryarray':list(reversed(labels))},
-                  xaxis_title='Passages mentioning item', yaxis_title=None)
-st.caption('Select a bar to inspect evidence. The selectors below also work independently.')
-event = st.plotly_chart(fig, on_select='rerun', selection_mode='points', use_container_width=True, key='evidence_chart')
-points = event.selection.points if event and event.selection else []
-clicked = None
-if points:
-    p = points[0]
-    if isinstance(p.get('customdata'), (tuple,list)) and p['customdata']:
-        clicked = p['customdata'][0]
-    elif 'y' in p:
-        clicked = p['y']
-item = st.selectbox('Item', labels, index=labels.index(clicked) if clicked in labels else 0)
-company = st.selectbox('Company', ['All companies'] + selected_companies)
-matching_ids = {e['passage_id'] for e in filtered if e['label']==item
-                and (company=='All companies' or e['company']==company)}
-matches = [r for r in ROWS if r['passage_id'] in matching_ids]
-st.write(f'**{len(matches)} matching passages**')
-if not matches:
-    st.stop()
 
-options = {f"{r['passage_id']} | {r['company']} | {r['title'][:75]}": r for r in matches}
-selection = st.selectbox('Open source passage', list(options))
-row = options[selection]
-aliases = GROUPS[kind][item]
-
-def mark(text, matches):
-    # Avoid HTML injection from TXT source and safely highlight matching terms.
-    pieces, last = [], 0
-    for a,b in matches:
-        if a < last:
-            continue
-        pieces.append(html.escape(text[last:a]))
-        pieces.append('<mark style="background:#ffd36d;color:#111">'+html.escape(text[a:b])+'</mark>')
-        last = b
-    pieces.append(html.escape(text[last:]))
-    return ''.join(pieces)
-
-st.markdown(f"**Passage:** `{row['passage_id']}` · **Document:** `{row['document_id']}`")
-st.write(row['title'])
-st.caption(f"Publication date: {row['publication_date'] or 'Unknown'}")
-if row['source_url']:
-    st.markdown(f"[Original publication]({row['source_url']})")
-st.markdown('#### Exact extracted passage')
-st.markdown('<div style="padding:14px;border:1px solid #aaa;border-radius:8px;white-space:pre-wrap">'
-            + mark(row['text'], spans(row['text'], aliases)) + '</div>', unsafe_allow_html=True)
-
-st.markdown('#### Original TXT document')
-source = (ROOT / row['file_path']).resolve()
-try:
-    source.relative_to(ROOT.resolve())
-    if not source.is_file() or source.suffix.lower() != '.txt':
-        raise ValueError('TXT source not found')
-    original = source.read_text(encoding='utf-8-sig').replace('\r\n','\n').replace('\r','\n')
-    # Find selected passage within the source, preserving full text.
-    match = re.search(re.escape(row['text']), original)
-    if match:
-        start, end = match.span()
-        document_html = (html.escape(original[:start]) +
-                         '<span style="background:#fff0c4;border-left:4px solid #c18b12">' +
-                         mark(original[start:end], spans(original[start:end], aliases)) +
-                         '</span>' + html.escape(original[end:]))
-        st.caption('Selected passage shaded; exact matching terms highlighted in yellow.')
-    else:
-        document_html = mark(original, spans(original, aliases))
-        st.warning('Passage could not be located verbatim; highlighting terms in full document instead.')
-    st.markdown('<div style="max-height:520px;overflow:auto;white-space:pre-wrap;'
-                'font-family:Georgia,serif;line-height:1.65;padding:16px;border:1px solid #aaa">'
-                + document_html + '</div>', unsafe_allow_html=True)
-except (OSError, ValueError) as ex:
-    st.warning(f'Original TXT unavailable: {ex}')
-
-# Download the evidence associated with the selected entity.
-download_columns = ['passage_id','document_id','company','title','publication_date','source_url','file_path','text']
-st.download_button('Download matching passages CSV',
-                   pd.DataFrame(matches)[download_columns].to_csv(index=False).encode('utf-8-sig'),
-                   file_name='ir550_evidence.csv', mime='text/csv')
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,61 @@
+﻿label,company,passage_count,total_company_passages,percent_of_company_passages
+United States,Amazon,1,148,0.68
+United States,D-Wave,15,63,23.81
+United States,Google,9,116,7.76
+United States,IBM,3,128,2.34
+United States,IonQ,14,83,16.87
+United Kingdom,Amazon,1,148,0.68
+United Kingdom,D-Wave,1,63,1.59
+United Kingdom,Google,2,116,1.72
+United Kingdom,IBM,1,128,0.78
+United Kingdom,IonQ,7,83,8.43
+Japan,Amazon,0,148,0.0
+Japan,D-Wave,7,63,11.11
+Japan,Google,3,116,2.59
+Japan,IBM,2,128,1.56
+Japan,IonQ,0,83,0.0
+Canada,Amazon,0,148,0.0
+Canada,D-Wave,3,63,4.76
+Canada,Google,0,116,0.0
+Canada,IBM,1,128,0.78
+Canada,IonQ,4,83,4.82
+Germany,Amazon,0,148,0.0
+Germany,D-Wave,1,63,1.59
+Germany,Google,1,116,0.86
+Germany,IBM,3,128,2.34
+Germany,IonQ,0,83,0.0
+France,Amazon,1,148,0.68
+France,D-Wave,0,63,0.0
+France,Google,0,116,0.0
+France,IBM,1,128,0.78
+France,IonQ,0,83,0.0
+China,Amazon,0,148,0.0
+China,D-Wave,0,63,0.0
+China,Google,0,116,0.0
+China,IBM,0,128,0.0
+China,IonQ,2,83,2.41
+Australia,Amazon,0,148,0.0
+Australia,D-Wave,1,63,1.59
+Australia,Google,0,116,0.0
+Australia,IBM,1,128,0.78
+Australia,IonQ,0,83,0.0
+Switzerland,Amazon,0,148,0.0
+Switzerland,D-Wave,0,63,0.0
+Switzerland,Google,0,116,0.0
+Switzerland,IBM,0,128,0.0
+Switzerland,IonQ,7,83,8.43
+South Korea,Amazon,0,148,0.0
+South Korea,D-Wave,0,63,0.0
+South Korea,Google,0,116,0.0
+South Korea,IBM,1,128,0.78
+South Korea,IonQ,5,83,6.02
+Austria,Amazon,0,148,0.0
+Austria,D-Wave,0,63,0.0
+Austria,Google,0,116,0.0
+Austria,IBM,0,128,0.0
+Austria,IonQ,1,83,1.2
+Russia,Amazon,0,148,0.0
+Russia,D-Wave,0,63,0.0
+Russia,Google,0,116,0.0
+Russia,IBM,0,128,0.0
+Russia,IonQ,1,83,1.2
